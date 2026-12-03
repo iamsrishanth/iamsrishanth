@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "login": "iamsrishanth",
-  "snapshot_date_utc": "2026-12-01",
+  "snapshot_date_utc": "2026-12-03",
   "account_created_year": 2023,
   "metrics": {
-    "original_public_repositories": 56,
+    "original_public_repositories": 57,
     "primary_languages": 9,
-    "repositories_pushed_last_30_days": 7
+    "repositories_pushed_last_30_days": 8
   },
   "primary_languages": [
     {
@@ -48,6 +48,12 @@
   ],
   "recent_repositories": [
     {
+      "name": "Sab-Ka-Malik",
+      "url": "https://github.com/iamsrishanth/Sab-Ka-Malik",
+      "pushed_date_utc": "2026-12-02",
+      "language": "—"
+    },
+    {
       "name": "OpenTrack360",
       "url": "https://github.com/iamsrishanth/OpenTrack360",
       "pushed_date_utc": "2026-11-29",
@@ -63,12 +69,6 @@
       "name": "OpenCaller",
       "url": "https://github.com/iamsrishanth/OpenCaller",
       "pushed_date_utc": "2026-11-22",
-      "language": "Kotlin"
-    },
-    {
-      "name": "weblaze-android",
-      "url": "https://github.com/iamsrishanth/weblaze-android",
-      "pushed_date_utc": "2026-11-18",
       "language": "Kotlin"
     }
   ]
