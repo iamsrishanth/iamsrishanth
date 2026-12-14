@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "login": "iamsrishanth",
-  "snapshot_date_utc": "2026-12-13",
+  "snapshot_date_utc": "2026-12-14",
   "account_created_year": 2023,
   "metrics": {
     "original_public_repositories": 57,
     "primary_languages": 9,
-    "repositories_pushed_last_30_days": 6
+    "repositories_pushed_last_30_days": 9
   },
   "primary_languages": [
     {
       "name": "TypeScript",
-      "repositories": 24
+      "repositories": 23
     },
     {
       "name": "Python",
-      "repositories": 14
+      "repositories": 15
     },
     {
       "name": "JavaScript",
-      "repositories": 5
+      "repositories": 4
     },
     {
       "name": "Kotlin",
@@ -48,28 +48,28 @@
   ],
   "recent_repositories": [
     {
-      "name": "Sab-Ka-Malik",
-      "url": "https://github.com/iamsrishanth/Sab-Ka-Malik",
-      "pushed_date_utc": "2026-12-02",
+      "name": "SAP",
+      "url": "https://github.com/iamsrishanth/SAP",
+      "pushed_date_utc": "2026-12-13",
       "language": "—"
     },
     {
-      "name": "OpenTrack360",
-      "url": "https://github.com/iamsrishanth/OpenTrack360",
-      "pushed_date_utc": "2026-11-29",
-      "language": "TypeScript"
-    },
-    {
-      "name": "Lound",
-      "url": "https://github.com/iamsrishanth/Lound",
-      "pushed_date_utc": "2026-11-26",
-      "language": "C#"
+      "name": "weblaze",
+      "url": "https://github.com/iamsrishanth/weblaze",
+      "pushed_date_utc": "2026-12-13",
+      "language": "Python"
     },
     {
       "name": "OpenCaller",
       "url": "https://github.com/iamsrishanth/OpenCaller",
-      "pushed_date_utc": "2026-11-22",
+      "pushed_date_utc": "2026-12-13",
       "language": "Kotlin"
+    },
+    {
+      "name": "OpenTrack360",
+      "url": "https://github.com/iamsrishanth/OpenTrack360",
+      "pushed_date_utc": "2026-12-13",
+      "language": "TypeScript"
     }
   ]
 }
