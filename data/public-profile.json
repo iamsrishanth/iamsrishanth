@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "login": "iamsrishanth",
-  "snapshot_date_utc": "2026-12-20",
+  "snapshot_date_utc": "2026-12-21",
   "account_created_year": 2023,
   "metrics": {
     "original_public_repositories": 57,
     "primary_languages": 9,
-    "repositories_pushed_last_30_days": 9
+    "repositories_pushed_last_30_days": 10
   },
   "primary_languages": [
     {
@@ -48,9 +48,15 @@
   ],
   "recent_repositories": [
     {
+      "name": "OpenTeleCRM",
+      "url": "https://github.com/iamsrishanth/OpenTeleCRM",
+      "pushed_date_utc": "2026-12-20",
+      "language": "TypeScript"
+    },
+    {
       "name": "weblaze-ems",
       "url": "https://github.com/iamsrishanth/weblaze-ems",
-      "pushed_date_utc": "2026-12-19",
+      "pushed_date_utc": "2026-12-20",
       "language": "TypeScript"
     },
     {
@@ -64,12 +70,6 @@
       "url": "https://github.com/iamsrishanth/SAP",
       "pushed_date_utc": "2026-12-13",
       "language": "—"
-    },
-    {
-      "name": "weblaze",
-      "url": "https://github.com/iamsrishanth/weblaze",
-      "pushed_date_utc": "2026-12-13",
-      "language": "Python"
     }
   ]
 }
