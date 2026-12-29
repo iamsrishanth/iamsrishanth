@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "login": "iamsrishanth",
-  "snapshot_date_utc": "2026-12-28",
+  "snapshot_date_utc": "2026-12-29",
   "account_created_year": 2023,
   "metrics": {
-    "original_public_repositories": 57,
+    "original_public_repositories": 58,
     "primary_languages": 9,
-    "repositories_pushed_last_30_days": 9
+    "repositories_pushed_last_30_days": 10
   },
   "primary_languages": [
     {
@@ -19,7 +19,7 @@
     },
     {
       "name": "JavaScript",
-      "repositories": 4
+      "repositories": 5
     },
     {
       "name": "Kotlin",
@@ -48,6 +48,12 @@
   ],
   "recent_repositories": [
     {
+      "name": "harry-archive",
+      "url": "https://github.com/iamsrishanth/harry-archive",
+      "pushed_date_utc": "2026-12-28",
+      "language": "JavaScript"
+    },
+    {
       "name": "weblaze-ems",
       "url": "https://github.com/iamsrishanth/weblaze-ems",
       "pushed_date_utc": "2026-12-23",
@@ -64,12 +70,6 @@
       "url": "https://github.com/iamsrishanth/Learn-nGrow",
       "pushed_date_utc": "2026-12-19",
       "language": "TypeScript"
-    },
-    {
-      "name": "SAP",
-      "url": "https://github.com/iamsrishanth/SAP",
-      "pushed_date_utc": "2026-12-13",
-      "language": "—"
     }
   ]
 }
